@@ -23,11 +23,11 @@ import {
     buildReferencesPrompt,
 } from "./preferences";
 
-// ─── CONFIG ───────────────────────────────────────────────────────────────────
+// ─── CONFIG ──────────────────────────────────────────────────────────────────
 const ANTHROPIC_API_KEY = process.env.EXPO_PUBLIC_ANTHROPIC_API_KEY ?? "";
 const MODEL = "claude-sonnet-4-20250514";
 
-// ─── TYPES ────────────────────────────────────────────────────────────────────
+// ─── TYPES ───────────────────────────────────────────────────────────────────
 interface Macro {
   kcal: number;
   protein: number;
